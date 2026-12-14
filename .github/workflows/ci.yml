@@ -17,3 +17,4 @@ jobs:
       - run: pip install -e ".[dev,gcp]"
       - run: pytest -q
       - run: rag eval
+      - run: docker build -t rag . && docker run --rm rag
