@@ -1,0 +1,30 @@
+{"q": "Quanto tempo tenho para pedir reembolso de uma despesa?", "answerable": true, "source": "reembolso-despesas.md", "must_include": ["30 dias"]}
+{"q": "Qual o valor máximo de uma corrida de aplicativo que a empresa reembolsa?", "answerable": true, "source": "reembolso-despesas.md", "must_include": ["R$ 80"]}
+{"q": "Preciso de aprovação do gestor para gastar R$ 700?", "answerable": true, "source": "reembolso-despesas.md", "must_include": ["R$ 500"]}
+{"q": "Em quanto tempo recebo um reembolso de R$ 2.000?", "answerable": true, "source": "reembolso-despesas.md", "must_include": ["5 dias úteis"]}
+{"q": "Quantos caracteres precisa ter a senha?", "answerable": true, "source": "seguranca-informacao.md", "must_include": ["14"]}
+{"q": "Com que frequência tenho que trocar minha senha?", "answerable": true, "source": "seguranca-informacao.md", "must_include": ["180 dias"]}
+{"q": "Perdi meu notebook, em quanto tempo devo avisar?", "answerable": true, "source": "seguranca-informacao.md", "must_include": ["1 hora"]}
+{"q": "Posso usar meu celular pessoal para acessar os sistemas internos?", "answerable": true, "source": "seguranca-informacao.md", "must_include": ["VPN"]}
+{"q": "Posso dividir minhas férias em partes?", "answerable": true, "source": "ferias-e-recesso.md", "must_include": ["3 períodos"]}
+{"q": "Com quanta antecedência peço férias?", "answerable": true, "source": "ferias-e-recesso.md", "must_include": ["45 dias"]}
+{"q": "Posso vender parte das minhas férias?", "answerable": true, "source": "ferias-e-recesso.md", "must_include": ["10 dias"]}
+{"q": "Tem recesso no fim do ano?", "answerable": true, "source": "ferias-e-recesso.md", "must_include": ["24 de dezembro"]}
+{"q": "Quantos dias por semana vou ao escritório?", "answerable": true, "source": "home-office.md", "must_include": ["3 dias"]}
+{"q": "Quanto a empresa paga de auxílio de internet para quem trabalha de casa?", "answerable": true, "source": "home-office.md", "must_include": ["R$ 150"]}
+{"q": "Posso trabalhar de outro país?", "answerable": true, "source": "home-office.md", "must_include": ["jurídico"]}
+{"q": "Em quanto tempo respondem um chamado crítico P1?", "answerable": true, "source": "suporte-sla.md", "must_include": ["15 minutos"]}
+{"q": "O que acontece quando um chamado P1 fica 30 minutos sem resposta?", "answerable": true, "source": "suporte-sla.md", "must_include": ["líder de plantão"]}
+{"q": "Por quanto tempo os dados de clientes ficam guardados depois que encerram a conta?", "answerable": true, "source": "lgpd-retencao-dados.md", "must_include": ["5 anos"]}
+{"q": "Qual o prazo para responder um pedido de exclusão de dados?", "answerable": true, "source": "lgpd-retencao-dados.md", "must_include": ["15 dias"]}
+{"q": "Em quanto tempo um vazamento precisa ser comunicado à ANPD?", "answerable": true, "source": "lgpd-retencao-dados.md", "must_include": ["3 dias úteis"]}
+{"q": "Qual o limite de diária de hotel em São Paulo?", "answerable": true, "source": "viagens-corporativas.md", "must_include": ["R$ 450"]}
+{"q": "Quanto tempo depois da viagem tenho que prestar contas?", "answerable": true, "source": "viagens-corporativas.md", "must_include": ["10 dias"]}
+{"q": "Posso colar dados de clientes no meu chatbot pessoal?", "answerable": true, "source": "uso-de-ia.md", "must_include": ["pessoais"]}
+{"q": "Uma IA pode decidir sozinha bloquear a conta de um cliente?", "answerable": true, "source": "uso-de-ia.md", "must_include": ["nunca"]}
+{"q": "Qual é o salário do CEO?", "answerable": false}
+{"q": "Como funciona o plano de saúde da empresa?", "answerable": false}
+{"q": "A empresa oferece stock options?", "answerable": false}
+{"q": "Qual a capital da França?", "answerable": false}
+{"q": "Quantos funcionários a Aurora Pay tem?", "answerable": false}
+{"q": "Como faço para pedir uma vaga de estacionamento?", "answerable": false}
